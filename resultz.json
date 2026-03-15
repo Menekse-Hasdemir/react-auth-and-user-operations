@@ -1,0 +1,206 @@
+{
+  "numTotalTestSuites": 1,
+  "numPassedTestSuites": 1,
+  "numFailedTestSuites": 0,
+  "numPendingTestSuites": 0,
+  "numTotalTests": 17,
+  "numPassedTests": 15,
+  "numFailedTests": 2,
+  "numPendingTests": 0,
+  "numTodoTests": 0,
+  "startTime": 1773578988933,
+  "success": false,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " contexts klasöründe AuthContext.jsx isimli Context Provider Componenti dosyası oluşturulmuş",
+          "status": "passed",
+          "title": "contexts klasöründe AuthContext.jsx isimli Context Provider Componenti dosyası oluşturulmuş",
+          "duration": 41,
+          "failureMessages": []
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " AuthContext.jsx dosyasında createContext() ile context oluşturulmuş",
+          "status": "passed",
+          "title": "AuthContext.jsx dosyasında createContext() ile context oluşturulmuş",
+          "duration": 10,
+          "failureMessages": []
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " AuthContext.jsx dosyasında AuthContext.Provider tanımlanmış",
+          "status": "passed",
+          "title": "AuthContext.jsx dosyasında AuthContext.Provider tanımlanmış",
+          "duration": 8,
+          "failureMessages": []
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " contexts klasöründe AuthContext Providera valuelar aktarılmış",
+          "status": "passed",
+          "title": "contexts klasöründe AuthContext Providera valuelar aktarılmış",
+          "duration": 7,
+          "failureMessages": []
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " App.jsxde oluşturulan provider kullanılmış",
+          "status": "passed",
+          "title": "App.jsxde oluşturulan provider kullanılmış",
+          "duration": 10,
+          "failureMessages": []
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " components klasöründe PrivateRoute.jsx isimli protected route componenti oluşturulmuş",
+          "status": "passed",
+          "title": "components klasöründe PrivateRoute.jsx isimli protected route componenti oluşturulmuş",
+          "duration": 4,
+          "failureMessages": []
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " PrivateRoute.jsx dosyasında login sayfasına redirect kullanılmış",
+          "status": "passed",
+          "title": "PrivateRoute.jsx dosyasında login sayfasına redirect kullanılmış",
+          "duration": 6,
+          "failureMessages": []
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " App.jsxde oluşturulan protected route componenti kullanılmış",
+          "status": "passed",
+          "title": "App.jsxde oluşturulan protected route componenti kullanılmış",
+          "duration": 6,
+          "failureMessages": []
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " main.jsxde routing için uygulama BrowserRouter ile sarmalanmış",
+          "status": "passed",
+          "title": "main.jsxde routing için uygulama BrowserRouter ile sarmalanmış",
+          "duration": 5,
+          "failureMessages": []
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " App.jsxde routelar eklenmiş",
+          "status": "passed",
+          "title": "App.jsxde routelar eklenmiş",
+          "duration": 5,
+          "failureMessages": []
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " Sayfa yüklendiğinde, login sayfası çıkıyor. headerda sadece login butonu var",
+          "status": "passed",
+          "title": "Sayfa yüklendiğinde, login sayfası çıkıyor. headerda sadece login butonu var",
+          "duration": 17,
+          "failureMessages": []
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " Login formu submit edildiğinde login oluyor. Headerda FRIENDS LIST, ADD FRIEND butonu görünüyor.",
+          "status": "passed",
+          "title": "Login formu submit edildiğinde login oluyor. Headerda FRIENDS LIST, ADD FRIEND butonu görünüyor.",
+          "duration": 744,
+          "failureMessages": []
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " Login olunca headerda logout butonu görünüyor, login butonu kayboluyor",
+          "status": "failed",
+          "title": "Login olunca headerda logout butonu görünüyor, login butonu kayboluyor",
+          "duration": 20,
+          "failureMessages": [
+            "expected <h1></h1> to be null // Object.is equality"
+          ],
+          "location": {
+            "line": 124,
+            "column": 39
+          }
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " Logout olunca login sayfası açılıyor",
+          "status": "passed",
+          "title": "Logout olunca login sayfası açılıyor",
+          "duration": 79,
+          "failureMessages": []
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " FRIENDS LIST sayfasında isimler doğru formatta -isim-email şeklinde görüntüleniyor",
+          "status": "failed",
+          "title": "FRIENDS LIST sayfasında isimler doğru formatta -isim-email şeklinde görüntüleniyor",
+          "duration": 573,
+          "failureMessages": [
+            "expected [ <button></button> ] to have a length of 2 but got 1"
+          ],
+          "location": {
+            "line": 141,
+            "column": 54
+          }
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " Login bilgisi localStorageda s11d2 anahtarı ile tutuluyor",
+          "status": "passed",
+          "title": "Login bilgisi localStorageda s11d2 anahtarı ile tutuluyor",
+          "duration": 566,
+          "failureMessages": []
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " Login bilgisi logout olunca localStoragedan siliniyor",
+          "status": "passed",
+          "title": "Login bilgisi logout olunca localStoragedan siliniyor",
+          "duration": 140,
+          "failureMessages": []
+        }
+      ],
+      "startTime": 1773578999349,
+      "endTime": 1773579001590,
+      "status": "failed",
+      "message": "",
+      "name": "/home/projects/vitejs-vite-ffzfzy/src/__tests__/index.test.jsx"
+    }
+  ]
+}

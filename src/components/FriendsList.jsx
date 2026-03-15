@@ -1,0 +1,41 @@
+import { useEffect, useState } from 'react';
+import { useAuth } from '../contexts/AuthContext';
+import axios from 'axios';
+
+export default function FriendsList(props) {
+  const [friends, setFriends] = useState([]);
+  const { token } = useAuth();
+
+  useEffect(() => {
+    const getFriends = async () => {
+      try {
+        const response = await axios.get(
+          'https://nextgen-project.onrender.com/api/s11d2/friends',
+          {
+            headers: {
+              authorization: token,
+            },
+          }
+        );
+        setFriends(response.data);
+      } catch (error) {
+        console.log('getFriend error', error);
+      }
+    };
+
+    if (token) {
+      getFriends();
+    }
+  }, [token]);
+
+  return (
+    <div className="friendListDiv">
+      <h1>FRIENDS LIST</h1>
+      {friends.map((friend, key) => (
+        <div className="friendList" key={key}>
+          -{friend.name}-{friend.email}
+        </div>
+      ))}
+    </div>
+  );
+}
